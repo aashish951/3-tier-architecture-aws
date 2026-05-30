@@ -85,7 +85,6 @@ three-tier-architecture-aws/
 
 ### Prerequisites
 
-- Web server with PHP support (XAMPP, WAMP, MAMP, etc.)
 - MySQL database
 
 ### Steps
