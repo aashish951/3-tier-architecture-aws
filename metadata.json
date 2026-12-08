@@ -1,0 +1,27 @@
+{
+  "project_name": "3-tier-architecture-aws",
+  "repo_url": "https://github.com/aashish951/3-tier-architecture-aws",
+  "description": "Three-tier Hello World web application deployed on AWS: NGINX frontend, PHP backend API and MySQL (RDS) database, each tier behind its own load balancer with auto-scaling EC2 instances.",
+  "owner": "aashish951",
+  "license": "MIT",
+  "domain": "cloud-infrastructure",
+  "tech_stack": {
+    "languages": ["PHP", "HTML", "CSS", "SQL", "Bash"],
+    "frameworks": [],
+    "tools": ["AWS", "NGINX", "Apache", "MySQL", "Git"],
+    "cloud_services": ["VPC", "EC2", "ALB", "Auto Scaling", "RDS", "NAT Gateway", "Security Groups", "Launch Template"]
+  },
+  "project_type": "3-tier web application",
+  "architecture": "Web ALB -> NGINX (ASG) -> App ALB -> PHP/Apache (ASG) -> RDS MySQL",
+  "complexity": "intermediate",
+  "loc": 403,
+  "files_count": 19,
+  "has_readme": true,
+  "has_tests": false,
+  "has_docs": true,
+  "original_work": false,
+  "contains_secrets": false,
+  "third_party_code": true,
+  "rights_granted": "non-exclusive training use only",
+  "ownership_retained": true
+}
