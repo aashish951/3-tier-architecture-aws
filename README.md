@@ -1,6 +1,4 @@
-s# Hello World Three-Tier Application
-
-This repository contains a simple "Hello World" application built using a three-tier architecture. The application demonstrates the fundamental concepts of separating frontend, backend, and database components in a web application.
+Automated AWS 3-Tier Infrastructure: Provisioned a highly available, fault-tolerant 3-tier web architecture on AWS using Terraform, deploying 40+ resources across multiple Availability Zones (AZs) to eliminate manual configuration.
 
 
 ## Architecture Diagram
